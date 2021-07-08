@@ -1,1 +1,0 @@
-[software requirements](https://drive.google.com/file/d/14dcz-704rk5BGCyXcbgmFKKsGx04-jMj/view?usp=sharing)
