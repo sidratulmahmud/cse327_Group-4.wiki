@@ -71,7 +71,7 @@ ListView(
 
 # Linked  Page 
 
-we can link one page to other pages in an application by using  onPressed( ) 
+We can link one page to other pages in an application by using  onPressed( ) 
 
 ## Example: 
  
