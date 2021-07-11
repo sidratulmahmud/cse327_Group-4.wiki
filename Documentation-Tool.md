@@ -8,7 +8,7 @@ Link: [Installation ](https://www.youtube.com/watch?v=0zx_eFyHRU0&ab_channel=Pro
 
 ## Using Android Studio:
 
-Follow the steps shown in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Android Studio” documentation tool (Link Given):
+Follow the steps shown in the YouTube Video below to have an idea about how to generate documentation from DART source codes using “Android Studio” documentation tool (Link Given):
 
 Link:
 
