@@ -2,7 +2,7 @@
  
 Always specify the type of member when its value type is known. Should avoid using var when possible because var is dynamic type and take more space and time to resolve. Variable name should be in lower case
 
-For Example: 
+### For Example: 
 int time =18;
 final Car car=Car();
 const double timeOut=2000.4;
