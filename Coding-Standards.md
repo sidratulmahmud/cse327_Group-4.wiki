@@ -81,6 +81,7 @@ when we are taking any image for the app from fire base it is determined as Netw
 ## For Example: 
 
 •	Firebase:      image: NetworkImage ("e.userImage "), 
+
 •	From File:   image:  AssetImage("images/welcome_logo.png ") 
 
 
