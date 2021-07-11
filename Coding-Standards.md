@@ -7,12 +7,12 @@ int time =18;
 final Car car=Car();
 const double timeOut=2000.4;
 
-To be noted not to write : 
+### To be noted not to write : 
 const timeOut=2000.4;
 final car=Car();
 
 
-### **Naming convention**
+# Naming convention
 
 Classes, enums, typedefs and extensions name should in Upper Case. Naming conventions make sure that the programmer knows how to name variable and classes so that they will be consistent and contain all the right information.
 
@@ -21,7 +21,7 @@ class MyApp {    },
 extension BucketList<A> on List<A> {   },
 
 
-### **Library specification imports for files**
+# Library specification imports for files
 
 While developing application we have to create multiple files in our lib folder and import it in one another. Use of absolute and relative together can create confusion. So to avoid this we should use relative imports for files.
 
@@ -38,8 +38,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 
 To be noted not to do like: import 'package:appname/utilities/app_config.dart';
 
- 
-### **Use ListView**
+# Use ListView
 
 ListView is the most commonly used scrolling widget. It displays its children one after another in the scroll direction. In the cross axis, the children are required to fill the ListView.
 There are four options for constructing a ListView 
@@ -63,7 +62,7 @@ ListView(
   ],
 )
 
-### Linked  Page 
+# Linked  Page 
 
 we can link one page to other page in application by using  onPressed( ) 
 
@@ -76,8 +75,7 @@ we can link one page to other page in application by using  onPressed( )
                            setState() {  page.name }
                    }),
 
-
-### Image Import: 
+# Image Import: 
 
 when we are taking any image for the app from fire base it is determined as NetworkImage and when the image is being taken from the file of the pc then it is determined as AssetImage
 ## For Example: 
@@ -87,7 +85,7 @@ when we are taking any image for the app from fire base it is determined as Netw
 
 
 
-### Use operator and avoid using as instead 
+# Use operator and avoid using as instead 
 
 Use of as operator can throw an exception if the cast is not possible. To avoid this exception, we can use is.
 
@@ -100,8 +98,7 @@ Use of as operator can throw an exception if the cast is not possible. To avoid 
 •	Not to use: 
        (item == Profile).name = 'App';
 
-
-### Use an external package
+# Use an external package
 
 You can use thousands of package for fluter which is help to make your app attractive and for add new things you have to add package.  You can find the  many packages for flutter in https://pub.dev/ 
 
