@@ -5,12 +5,15 @@ Always specify the type of member when its value type is known. Should avoid usi
 ### For Example:
 
 int time =18;
+
 final Car car=Car();
+
 const double timeOut=2000.4;
 
 ### To be noted not to write : 
 
 const timeOut=2000.4;
+
 final car=Car();
 
 
@@ -21,6 +24,7 @@ Classes, enums, typedefs, and extensions names should in Upper Case. Naming conv
 ## For Example: 
 
 class MyApp {    },
+
 extension BucketList<A> on List<A> {   },
 
 
