@@ -16,7 +16,7 @@ final car=Car();
 
 Classes, enums, typedefs and extensions name should in Upper Case. Naming conventions make sure that the programmer knows how to name variable and classes so that they will be consistent and contain all the right information.
 
-For Example: 
+## For Example: 
 class MyApp {    },
 extension BucketList<A> on List<A> {   },
 
@@ -25,7 +25,7 @@ extension BucketList<A> on List<A> {   },
 
 While developing application we have to create multiple files in our lib folder and import it in one another. Use of absolute and relative together can create confusion. So to avoid this we should use relative imports for files.
 
-For Example:
+## For Example:
 1.	For create a simple page we have to imports 
 import 'package:flutter/material.dart'; 
 
@@ -44,7 +44,7 @@ To be noted not to do like: import 'package:appname/utilities/app_config.dart';
 ListView is the most commonly used scrolling widget. It displays its children one after another in the scroll direction. In the cross axis, the children are required to fill the ListView.
 There are four options for constructing a ListView 
 
-For example:  
+## For example:  
 ListView(
   padding: const EdgeInsets.all(8),
   children: <Widget>[
@@ -62,3 +62,52 @@ ListView(
     ),
   ],
 )
+
+### Linked  Page 
+
+we can link one page to other page in application by using  onPressed( ) 
+
+## Example: 
+ 
+
+   children: [
+                 Container(
+                           child: RaisedButton(onPressed: () {
+                           setState() {  page.name }
+                   }),
+
+
+### Image Import: 
+
+when we are taking any image for the app from fire base it is determined as NetworkImage and when the image is being taken from the file of the pc then it is determined as AssetImage
+## For Example: 
+
+•	Firebase:      image: NetworkImage ("e.userImage "), 
+•	From File:   image:  AssetImage("images/welcome_logo.png ") 
+
+
+
+### Use operator and avoid using as instead 
+
+Use of as operator can throw an exception if the cast is not possible. To avoid this exception, we can use is.
+
+## For Example:
+
+•	Use Like that : 
+     if (item is Profile)
+     item.name = 'App';
+
+•	Not to use: 
+       (item == Profile).name = 'App';
+
+
+### Use an external package
+
+You can use thousands of package for fluter which is help to make your app attractive and for add new things you have to add package.  You can find the  many packages for flutter in https://pub.dev/ 
+
+## Example:  
+  
+•	For firebase : cloud_firestore: ^0.14.0+2
+•	For bottom: bottom_navy_bar: ^5.5.0
+•	For image slide show : carousel_pro: ^1.0.0
+
