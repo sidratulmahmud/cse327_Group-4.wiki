@@ -105,6 +105,8 @@ You can use thousands of package for fluter which is help to make your app attra
 ## Example:  
   
 •	For firebase : cloud_firestore: ^0.14.0+2
+
 •	For bottom: bottom_navy_bar: ^5.5.0
+
 •	For image slide show : carousel_pro: ^1.0.0
 
