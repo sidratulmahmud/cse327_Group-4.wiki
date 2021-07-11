@@ -2,7 +2,7 @@
 
 Always specify the type of member when its value type is known. Should avoid using var when possible because var is the dynamic type and take more space and time to resolve. Variable name should be in lower case
 
-### For Example:
+###  Example:
 
 int time =18;
 
@@ -21,18 +21,18 @@ final car=Car();
 
 Classes, enums, typedefs, and extensions names should in Upper Case. Naming conventions make sure that the programmer knows how to name variables and classes so that they will be consistent and contain all the right information.
 
-## For Example: 
+###  Example: 
 
 class MyApp {    },
 
 extension BucketList<A> on List<A> {   },
 
 
-# Library specification imports for files
+## Library specification imports for files
 
 While developing an application we have to create multiple files in our lib folder and import them into one another. The use of absolute and relative together can create confusion. So to avoid this we should use relative imports for files.
 
-## For Example:
+###  Example:
 1.	For create a simple page we have to imports 
 import 'package:flutter/material.dart'; 
 
@@ -45,12 +45,12 @@ import 'package:firebase_auth/firebase_auth.dart';
 
 To be noted not to do like: import 'package:appname/utilities/app_config.dart';
 
-# Use ListView
+## Use ListView
 
 ListView is the most commonly used scrolling widget. It displays its children one after another in the scroll direction. In the cross axis, the children are required to fill the ListView.
 There are four options for constructing a ListView 
 
-## For example:  
+###  Example:  
 ListView(
   padding: const EdgeInsets.all(8),
   children: <Widget>[
@@ -69,11 +69,11 @@ ListView(
   ],
 )
 
-# Linked  Page 
+## Linked  Page 
 
 We can link one page to other pages in an application by using  onPressed( ) 
 
-## Example: 
+### Example: 
  
 
    children: [
@@ -82,10 +82,10 @@ We can link one page to other pages in an application by using  onPressed( )
                            setState() {  page.name }
                    }),
 
-# Image Import: 
+## Image Import: 
 
 when we are taking any image for the app from firebase it is determined as NetworkImage and when the image is being taken from the file of the pc then it is determined as AssetImage
-## For Example: 
+### Example: 
 
 •	Firebase:      image: NetworkImage ("e.userImage "), 
 
@@ -93,11 +93,11 @@ when we are taking any image for the app from firebase it is determined as Netwo
 
 
 
-# Use operator and avoid using as instead 
+## Use operator and avoid using as instead 
 
 Use of as operator can throw an exception if the cast is not possible. To avoid this exception, we can use is.
 
-## For Example:
+### For Example:
 
 •	Use Like that : 
      if (item is Profile)
@@ -106,11 +106,11 @@ Use of as operator can throw an exception if the cast is not possible. To avoid 
 •	Not to use: 
        (item == Profile).name = 'App';
 
-# Use an external package
+## Use an external package
 
 You can use thousands of package for fluter which is help to make your app attractive and for add new things you have to add package.  You can find the  many packages for flutter in https://pub.dev/ 
 
-## Example:  
+### Example:  
   
 •	For firebase : cloud_firestore: ^0.14.0+2
 
