@@ -1,4 +1,4 @@
-### ### **Specify the Type of Class Variables/Member**
+# Specify the Type of Class Variables/Member
  
 Always specify the type of member when its value type is known. Should avoid using var when possible because var is dynamic type and take more space and time to resolve. Variable name should be in lower case
 
