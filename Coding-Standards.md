@@ -97,7 +97,7 @@ when we are taking any image for the app from firebase it is determined as Netwo
 
 Use of as operator can throw an exception if the cast is not possible. To avoid this exception, we can use is.
 
-### For Example:
+### Example:
 
 •	Use Like that : 
      if (item is Profile)
