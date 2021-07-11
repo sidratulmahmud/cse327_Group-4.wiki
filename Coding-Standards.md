@@ -21,7 +21,7 @@ class MyApp {    },
 extension BucketList<A> on List<A> {   },
 
 
-### **Library specification imports for files **
+### **Library specification imports for files**
 
 While developing application we have to create multiple files in our lib folder and import it in one another. Use of absolute and relative together can create confusion. So to avoid this we should use relative imports for files.
 
