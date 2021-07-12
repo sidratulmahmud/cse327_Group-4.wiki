@@ -34,6 +34,7 @@ While developing an application we have to create multiple files in our lib fold
 
 ###  Example:
 1.	For create a simple page we have to imports 
+
 import 'package:flutter/material.dart'; 
 
 2.	To link one page to another page we have to import 
@@ -41,6 +42,7 @@ import 'package:flutter/material.dart';
 import '../screen/signup.dart';
 
 3.	For link with firebase we have to import
+
 import 'package:firebase_auth/firebase_auth.dart';
 
 To be noted not to do like: import 'package:appname/utilities/app_config.dart';
@@ -52,21 +54,38 @@ There are four options for constructing a ListView
 
 ###  Example:  
 ListView(
-  padding: const EdgeInsets.all(8),
+  
+padding: const EdgeInsets.all(8),
+
   children: <Widget>[
+
     Container(
+
       height: 30,
+
       color: Colors.blue,
+
       child:  Center(
+
       child: Text(‘Text1')),
+
+
     ),
+
     Container(
+
       height: 50,
+
       color: Colors.red,
+
       child: const Center(
+
       child: Text(‘Text2')),
+
     ),
+
   ],
+
 )
 
 ## Linked  Page 
@@ -77,10 +96,16 @@ We can link one page to other pages in an application by using  onPressed( )
  
 
    children: [
+
+
+
                  Container(
+
                            child: RaisedButton(onPressed: () {
+
                            setState() {  page.name }
-                   }),
+ 
+                  }),
 
 ## Image Import: 
 
