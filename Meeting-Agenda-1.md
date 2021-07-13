@@ -1,4 +1,4 @@
-Date/Location: 09-July-2021, Discord
+## Date/Location: 09-July-2021, Discord
 
 Information Updates/Reminders
 =============================
