@@ -114,45 +114,45 @@ The operating environment to build ‘Amader Shop’ project is listed below:
 
 ## Requirements
 ## 3.1 Functional Requirements
-1. As a user, I want to see the trending and new products after login.
-Confirmation:
-•	At first, user has to create an account by filling up a form with information such as Name, Email, password, phone number, address. Here, the password must have 6 characters.
-•	Next sign up, user can login in the app with his/her email and password
-•	After successfully login, user can see the trending and new products appear in the screen.
-•	If user do not put the email and password correctly while log in, he/she will remain in the same page and a message will appear about the problem.
-2. As a user, I want to see categorized options for products like mouse, keyboard, monitor etc. so that I will be able to browse through various products which will be sorted according to its category.
-Confirmation:
-•	After successfully login, user can find different Icons such as monitor, keyboard, mouse, headphone, laptop which will refer each type of individual products. 
+1. As a user, I want to see the trending and new products after login.\
+Confirmation:\
+•	At first, user has to create an account by filling up a form with information such as Name, Email, password, phone number, address. Here, the password must have 6 characters.\
+•	Next sign up, user can login in the app with his/her email and password\
+•	After successfully login, user can see the trending and new products appear in the screen.\
+•	If user do not put the email and password correctly while log in, he/she will remain in the same page and a message will appear about the problem.\
+2. As a user, I want to see categorized options for products like mouse, keyboard, monitor etc. so that I will be able to browse through various products which will be sorted according to its category.\
+Confirmation:\
+•	After successfully login, user can find different Icons such as monitor, keyboard, mouse, headphone, laptop which will refer each type of individual products.\
 •	By clicking on the keyboard icon, it will take user into another page where he/ she can see all types of keyboards.
-3. As a user, I want to search product by name.
-Confirmation:
+3. As a user, I want to search product by name.\
+Confirmation:\
 •	From the search button, the user will be able to search for the desired product at an
-Instant by giving first few letters of the product name as an input.
+Instant by giving first few letters of the product name as an input.\
 4. As a user, I want to see product details after clicking on a particular product.
-Confirmation:
-•	After selecting the product, the user can see the product details which include price, rating and description.
-•	In the description, user can see more complete details such as color, warranty etc.
-5. As a user, I want to find a menu bar in homepage.
-Confirmation:
-•	User can find a menu bar in the top left side in the homepage.
-•	At first, user can see his/ her profile picture, name and email in the top of the menu bar.
-•	Then, user can find different options such as profile, home, checkout, contact us, about us and logout. 
+Confirmation:\
+•	After selecting the product, the user can see the product details which include price, rating and description.\
+•	In the description, user can see more complete details such as color, warranty etc.\
+5. As a user, I want to find a menu bar in homepage.\
+Confirmation:\
+•	User can find a menu bar in the top left side in the homepage.\
+•	At first, user can see his/ her profile picture, name and email in the top of the menu bar.\
+•	Then, user can find different options such as profile, home, checkout, contact us, about us and logout.\
 
 
-6. As a user, I want to have a profile option.
-Confirmation:
-•	User can view his / her information such as profile picture, name, email, gender, phone number, address by clicking on the profile option.
-•	User can edit his/her information provided while signing up by clicking on the ‘edit profile’ option if they wish to. 
-7. As a user, I want to have an option to contact with the shop.
-•	User will find contact us option in the menu bar.
-•	User can send message about any query and problems to the shop through a form where they need to put their name, email and message. Then he/she need to submit the form.
-8. As a user, I want a cart option where my wished product can be listed. 
-•	At first, after selecting the desired product, user can add product to the cart as many quantities as he/she wants. 
-•	After adding to the cart, user can see the total amount, quantity and order option by clicking on the payment option.  
-•	Then, user can place order it they want to. By clicking order, there will be a message for the confirmation of the order. 
-9. As a user, I want to have a review option so that I can give my review regarding any product or services. 
+6. As a user, I want to have a profile option.\
+Confirmation:\
+•	User can view his / her information such as profile picture, name, email, gender, phone number, address by clicking on the profile option.\
+•	User can edit his/her information provided while signing up by clicking on the ‘edit profile’ option if they wish to.\ 
+7. As a user, I want to have an option to contact with the shop.\
+•	User will find contact us option in the menu bar.\
+•	User can send message about any query and problems to the shop through a form where they need to put their name, email and message. Then he/she need to submit the form.\
+8. As a user, I want a cart option where my wished product can be listed.\
+•	At first, after selecting the desired product, user can add product to the cart as many quantities as he/she wants.\ 
+•	After adding to the cart, user can see the total amount, quantity and order option by clicking on the payment option.\  
+•	Then, user can place order it they want to. By clicking order, there will be a message for the confirmation of the order.\ 
+9. As a user, I want to have a review option so that I can give my review regarding any product or services.\
 •	User will have an option to review the product if the product is bad or good and
-can give the review accordingly.
+can give the review accordingly.\
 	
 ## 3.2 Non-Functional Requirements
 
