@@ -93,11 +93,11 @@ Use of as operator can throw an exception if the cast is not possible. To avoid 
 ### Example:
 
 • Use Like that : 
-  if (item is Profile)
+  if (item == Profile)
   item.name = 'App';
 
 • Not to use: 
-  (item == Profile).name = 'App';
+  (item is Profile).name = 'App';
 
 ## Use an external package
 
