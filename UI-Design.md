@@ -1,2 +1,0 @@
-Amader Shop
-First page:
