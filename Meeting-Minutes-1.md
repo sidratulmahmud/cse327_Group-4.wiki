@@ -22,4 +22,4 @@ came up with at least one Documentation Tool (two if possible).
 | Action   | Allocated team member(s) | deadline |
 | ------------- | ------------- |------------- |
 | Research Coding Standards  | M, SH  | 12/07/2021 |
-| Documentation Tool | SM |12/07/2021 |
+| Documentation Tool | SM, A |12/07/2021 |
