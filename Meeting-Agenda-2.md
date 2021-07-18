@@ -1,4 +1,4 @@
-Date/Location: 19-July-2021
+Date/Location: 18-July-2021
 
 # Information Updates/Reminder
 * The next 1 week, we are going to work on a use case diagram, use case details and UI design draft
