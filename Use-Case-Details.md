@@ -40,6 +40,27 @@
 3.	Exception: Internet error and will stay at the same page.
 
 
+# **Title: User can edit profile**
+## **Actor: User**
+### **Scenario:** 
+1.	 User can view their profile.
+2.	User can set their profile by taking photo 
+3.	User can edit their Name, Addresses, phone number, Gender, Profile photo
+4.	User can’t edit their Email ID
+### **Exception:**
+1.	Stay in white page.
+2.	Internet connecting error.
+### **Pre-conditions:**
+1.	User can read and write English.
+2.	User will have an Android phone.
+3.	User is familiar with different apps and knows their functions.
+4.	User has an Internet connection.
+### **Post Conditions:** 
+1.	Successful: Profile Edit successfully
+2.	Unsuccessful: Please fill up your information 
+3.	Exception: Internet error/ Stay in white page
+
+
 # **Title: Search Items**
 ## **Actor: User**
 ### **Scenario:**
@@ -79,7 +100,7 @@
 3.	Exception: Internet error / stay in white page.
 
 
-# **Title: User can add items on add to cart **
+# **Title: User can add items on add to cart**
 ## **Actor: User**
 ### **Scenario:**
 1.	User can add items on cart
@@ -98,27 +119,6 @@
 1.	Successful:  Add cart will be shown on page
 2.	Unsuccessful: No products found on cart
 3.	Exception: : Internet error / Show a white page
-
-
-# **Title: User can edit profile**
-## **Actor: User**
-### **Scenario:** 
-1.	 User can view their profile.
-2.	User can set their profile by taking photo 
-3.	User can edit their Name, Addresses, phone number, Gender, Profile photo
-4.	User can’t edit their Email ID
-### **Exception:**
-1.	Stay in white page.
-2.	Internet connecting error.
-### **Pre-conditions:**
-1.	User can read and write English.
-2.	User will have an Android phone.
-3.	User is familiar with different apps and knows their functions.
-4.	User has an Internet connection.
-### **Post Conditions:** 
-1.	Successful: Profile Edit successfully
-2.	Unsuccessful: Please fill up your information 
-3.	Exception: Internet error/ Stay in white page 
 
 
 # **Title: User can Purchase items** 
@@ -162,7 +162,7 @@
 
 # **Title: User can Logout** 
 ## **Actor: User**
-### **Scenario: **
+### **Scenario:**
 1.	User can logout form application
 2.	Next time have to login again 
 ### **Exception:**
@@ -173,7 +173,7 @@
 2.	User will have an Android phone.
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
-### **Post Conditions: **
+### **Post Conditions:**
 1.	Successful:  Login successfully done 
 2.	Unsuccessful: Logout error please check internet connection
 3.	Exception: Internet connecting error.
