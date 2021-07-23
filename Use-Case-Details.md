@@ -1,20 +1,20 @@
 
 # **Title: Create an Account**
 ## **Actor: User**
-**Scenario: **
+### **Scenario: **
 1.	User have to input E-mail, Password, Name, Gender, Phone Number and Address.
 2.	Check Email Address if valid or not.
 3.	Store new database in Firebase.
-**Exception:**
+### **Exception:**
 1.	Email Address is not valid.
 2.	Please fill-up the form. 
 3.	Internet connecting error. 
-**Pre-conditions:**
+### **Pre-conditions:**
 1.	User can read and write English.
 2.	User will have an Android phone.
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
-**Post Conditions: **
+### **Post Conditions: **
 1.	Successful: Account has been created successfully.
 2.	Unsuccessful: Internet error / User has not filled up all the information.
 3.	Exception: Stay in same page 
