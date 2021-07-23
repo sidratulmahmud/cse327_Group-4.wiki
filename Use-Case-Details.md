@@ -1,10 +1,9 @@
-
-# **Title: Create an Account**
-## **Actor: User**
+##  **Title: Create an Account**
+### **Actor: User**
 ### **Scenario:** 
-1.	User have to input E-mail, Password, Name, Gender, Phone Number and Address.
-2.	Check Email Address if valid or not.
-3.	Store new database in Firebase.
+1.	User has to input E-mail, Password, Name, Gender, Phone Number, and Address.
+2.	Check Email Addresses if valid or not.
+3.	Store a new database in Firebase.
 ### **Exception:**
 1.	Email Address is not valid.
 2.	Please fill-up the form. 
@@ -17,15 +16,15 @@
 ### **Post Conditions:** 
 1.	**Successful:** Account has been created successfully.
 2.	**Unsuccessful:** Internet error / User has not filled up all the information.
-3.	**Exception:** Stay in same page 
+3.	**Exception:** Stay on the same page 
 
 
-# **Title: User Login to Application** 
-## **Actor: User**
+## **Title: User Login to Application** 
+### **Actor: User**
 ### **Scenario:**
 1.	Have to input Email and Password
 2.	Check Email and Password with database if valid or not 
-3.	Auto login if it’s not logout before. 
+3.	Auto login if it does not log out before. 
 ### **Exception:**
 1.	Internet connecting error.
 2.	Form is not filled up.
@@ -36,19 +35,19 @@
 4.	User has an Internet connection.
 ### **Post Conditions:** 
 1.	**Successful:**  Login to the application 
-2.	**Unsuccessful:** Stay same page with showing user id and password incorrect/ please fill- up the form 
-3.	**Exception:** Internet error and will stay at the same page.
+2.	**Unsuccessful:** Stay the same page with showing user id and password incorrect/ please fill-up the form 
+3.	**Exception:** Internet error and will stay on the same page.
 
 
-# **Title: User can edit profile**
-## **Actor: User**
+## **Title: User can edit profile**
+### **Actor: User**
 ### **Scenario:** 
 1.	User can view their profile.
-2.	User can set their profile by taking photo 
+2.	User can set their profile by taking a photo 
 3.	User can edit their Name, Addresses, phone number, Gender, Profile photo
 4.	User can’t edit their Email ID
 ### **Exception:**
-1.	Stay in white page.
+1.	Stay on a white page.
 2.	Internet connecting error.
 ### **Pre-conditions:**
 1.	User can read and write English.
@@ -61,33 +60,33 @@
 3.	**Exception:** Internet error/ Stay in white page
 
 
-# **Title: Search Items**
-## **Actor: User**
+## **Title: Search Items**
+### **Actor: User**
 ### **Scenario:**
 1.	User can search an item with name doesn’t matter capital latter or small latter 
-2.	If item is not available, then show no item found
+2.	If the item is not available, then show no item found
 ### **Exception:**
 1.	Internet connecting error.
-2.	Stay in white page.
+2.	Stay on a white page.
 ### **Pre-conditions:**
 1.	User can read and write English.
 2.	User will have an Android phone.
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	**Successful:** Items will show in page
+1.	**Successful:** Items will show on the page
 2.	**Unsuccessful:** Items are not found
 3.	**Exception:** Internet error / white page / stay in same page 
 
 
 # **Title: User can see Items Information**  
-## **Actor: User**
+### **Actor: User**
 ### **Scenario:**
 1.	User can see all categories of items
 2.	User can see details of the items.
-3.	User can see top sell and treading items in home page 
+3.	User can see top sell and treading items on home page 
 ### **Exception:**
-1.	Stay in white page.
+1.	Stay on a white page.
 2.	Internet connecting error.
 ### **Pre-conditions:**
 1.	User can read and write English.
@@ -95,18 +94,18 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:**
-1.	**Successful:** If items available user can see
-2.	**Unsuccessful:** If items not available user can see white page
+1.	**Successful:** If items are available user can see
+2.	**Unsuccessful:** If items are not available user can see a white page
 3.	**Exception:** Internet error / stay in white page.
 
 
 # **Title: User can add items on add to cart**
-## **Actor: User**
+### **Actor: User**
 ### **Scenario:**
 1.	User can add items on cart
 2.	User can edit there add cart
-3.	User can delete old item and add new items on cart 
-4.	User can increase their item’s quantity  
+3.	User can delete the old items and add new items on cart 
+4.	Users can increase their item’s quantity  
 ### **Exception:**
 1.	Show a White page
 2.	Internet connecting error 
@@ -117,12 +116,12 @@
 4.	User has an Internet connection.
 ### **Post Conditions:** 
 1.	**Successful:**  Add cart will be shown on page
-2.	**Unsuccessful:** No products found on cart
+2.	**Unsuccessful:** No products found on the cart
 3.	**Exception:** Internet error / Show a white page
 
 
-# **Title: User can Purchase items** 
-## **Actor: User**
+## **Title: User can Purchase items** 
+### **Actor: User**
 ### **Scenario:** 
 1.	User have to click payment button.
 2.	Automatically added their information on payment option 
@@ -141,13 +140,13 @@
 3.	**Exception:** Internet error / show white page 
 
 
-# **Title: User can Contact with Us** 
-## **Actor: User**
+## **Title: User can Contact with Us** 
+### **Actor: User**
 ### **Scenario:** 
 1.	User can send their important message 
-2.	User can chat with us.
+2.	Users can chat with us.
 ### **Exception:**
-1.	Stay in white page.
+1.	Stay on a white page.
 2.	Internet connecting error.
 ### **Pre-conditions:**
 1.	User can read and write English.
@@ -160,8 +159,8 @@
 3.	**Exception:** Internet connecting error.
 
 
-# **Title: User can Logout** 
-## **Actor: User**
+## **Title: User can Logout** 
+### **Actor: User**
 ### **Scenario:**
 1.	User can logout form application
 2.	Next time have to login again 
@@ -177,9 +176,3 @@
 1.	**Successful:**  Login successfully done 
 2.	**Unsuccessful:** Logout error please check internet connection
 3.	**Exception:** Internet connecting error.
-
-
-
-
-
-
