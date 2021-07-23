@@ -18,7 +18,7 @@
 2.	Unsuccessful: Internet error / User has not filled up all the information.
 3.	Exception: Stay in same page 
 
-# **Title: User Login to Application **
+# **Title: User Login to Application** 
 ## **Actor: User**
 ### **Scenario: **
 1.	Have to input Email and Password
