@@ -1,3 +1,4 @@
+
 # **Title: Create an Account**
 ## **Actor: User**
 ### **Scenario:** 
@@ -18,9 +19,10 @@
 2.	Unsuccessful: Internet error / User has not filled up all the information.
 3.	Exception: Stay in same page 
 
+
 # **Title: User Login to Application** 
 ## **Actor: User**
-### **Scenario: **
+### **Scenario:**
 1.	Have to input Email and Password
 2.	Check Email and Password with database if valid or not 
 3.	Auto login if it’s not logout before. 
@@ -37,12 +39,12 @@
 2.	Unsuccessful: Stay same page with showing user id and password incorrect/ please fill- up the form 
 3.	Exception: Internet error and will stay at the same page.
 
-# **Title: Search Items **
+
+# **Title: Search Items**
 ## **Actor: User**
-### **Scenario: **
+### **Scenario:**
 1.	User can search an item with name doesn’t matter capital latter or small latter 
 2.	If item is not available, then show no item found
-  
 ### **Exception:**
 1.	Internet connecting error.
 2.	Stay in white page.
@@ -57,10 +59,9 @@
 3.	Exception: Internet error / white page / stay in same page 
 
 
-
 # **Title: User can see Items Information**  
 ## **Actor: User**
-### **Scenario: **
+### **Scenario:**
 1.	User can see all categories of items
 2.	User can see details of the items.
 3.	User can see top sell and treading items in home page 
@@ -72,19 +73,15 @@
 2.	User will have an Android phone.
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
-### **Post Conditions: **
+### **Post Conditions:**
 1.	Successful: If items available user can see
 2.	Unsuccessful: If items not available user can see white page
 3.	Exception: Internet error / stay in white page.
 
 
-
-
-
-
 # **Title: User can add items on add to cart **
 ## **Actor: User**
-### **Scenario: **
+### **Scenario:**
 1.	User can add items on cart
 2.	User can edit there add cart
 3.	User can delete old item and add new items on cart 
@@ -103,8 +100,7 @@
 3.	Exception: : Internet error / Show a white page
 
 
-
-## **# **Title: User can edit profile**  **
+# **Title: User can edit profile**
 ## **Actor: User**
 ### **Scenario:** 
 1.	 User can view their profile.
@@ -131,11 +127,9 @@
 1.	User have to click payment button.
 2.	Automatically added their information on payment option 
 3.	User have to pay cash on delivery.
-
 ### **Exception:**
 1.	Show white page.
 2.	Internet connecting error.
-
 ### **Pre-conditions:**
 4.	User can read and write English.
 5.	User will have an Android phone.
@@ -145,7 +139,6 @@
 8.	Successful:  Payment successfully 
 9.	Unsuccessful: No items found add items 
 10.	Exception: Internet error / show white page 
-
 
 
 # **Title: User can Contact with Us** 
@@ -165,7 +158,6 @@
 1.	Successful:  Message has been sent to our admin
 2.	Unsuccessful: Message is not sent please try again 
 3.	Exception: Internet connecting error.
-
 
 
 # **Title: User can Logout** 
