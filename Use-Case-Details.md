@@ -131,14 +131,14 @@
 1.	Show white page.
 2.	Internet connecting error.
 ### **Pre-conditions:**
-4.	User can read and write English.
-5.	User will have an Android phone.
-6.	User is familiar with different apps and knows their functions.
-7.	User has an Internet connection.
+1.	User can read and write English.
+2.	User will have an Android phone.
+3.	User is familiar with different apps and knows their functions.
+4.	User has an Internet connection.
 ### **Post Conditions:** 
-8.	Successful:  Payment successfully 
-9.	Unsuccessful: No items found add items 
-10.	Exception: Internet error / show white page 
+1.	Successful:  Payment successfully 
+2.	Unsuccessful: No items found add items 
+3.	Exception: Internet error / show white page 
 
 
 # **Title: User can Contact with Us** 
