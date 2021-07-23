@@ -15,9 +15,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful: Account has been created successfully.
-2.	Unsuccessful: Internet error / User has not filled up all the information.
-3.	Exception: Stay in same page 
+1.	**Successful:** Account has been created successfully.
+2.	**Unsuccessful:** Internet error / User has not filled up all the information.
+3.	**Exception:** Stay in same page 
 
 
 # **Title: User Login to Application** 
@@ -35,15 +35,15 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful:  Login to the application 
-2.	Unsuccessful: Stay same page with showing user id and password incorrect/ please fill- up the form 
-3.	Exception: Internet error and will stay at the same page.
+1.	**Successful:**  Login to the application 
+2.	**Unsuccessful:** Stay same page with showing user id and password incorrect/ please fill- up the form 
+3.	**Exception:** Internet error and will stay at the same page.
 
 
 # **Title: User can edit profile**
 ## **Actor: User**
 ### **Scenario:** 
-1.	 User can view their profile.
+1.	User can view their profile.
 2.	User can set their profile by taking photo 
 3.	User can edit their Name, Addresses, phone number, Gender, Profile photo
 4.	User can’t edit their Email ID
@@ -56,9 +56,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful: Profile Edit successfully
-2.	Unsuccessful: Please fill up your information 
-3.	Exception: Internet error/ Stay in white page
+1.	**Successful:** Profile Edit successfully
+2.	**Unsuccessful:** Please fill up your information 
+3.	**Exception:** Internet error/ Stay in white page
 
 
 # **Title: Search Items**
@@ -75,9 +75,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful: Items will show in page
-2.	Unsuccessful: Items are not found
-3.	Exception: Internet error / white page / stay in same page 
+1.	**Successful:** Items will show in page
+2.	**Unsuccessful:** Items are not found
+3.	**Exception:** Internet error / white page / stay in same page 
 
 
 # **Title: User can see Items Information**  
@@ -95,9 +95,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:**
-1.	Successful: If items available user can see
-2.	Unsuccessful: If items not available user can see white page
-3.	Exception: Internet error / stay in white page.
+1.	**Successful:** If items available user can see
+2.	**Unsuccessful:** If items not available user can see white page
+3.	**Exception:** Internet error / stay in white page.
 
 
 # **Title: User can add items on add to cart**
@@ -116,9 +116,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful:  Add cart will be shown on page
-2.	Unsuccessful: No products found on cart
-3.	Exception: : Internet error / Show a white page
+1.	**Successful:**  Add cart will be shown on page
+2.	**Unsuccessful:** No products found on cart
+3.	**Exception:** Internet error / Show a white page
 
 
 # **Title: User can Purchase items** 
@@ -136,9 +136,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful:  Payment successfully 
-2.	Unsuccessful: No items found add items 
-3.	Exception: Internet error / show white page 
+1.	**Successful:**  Payment successfully 
+2.	**Unsuccessful:** No items found add items 
+3.	**Exception:** Internet error / show white page 
 
 
 # **Title: User can Contact with Us** 
@@ -155,9 +155,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:** 
-1.	Successful:  Message has been sent to our admin
-2.	Unsuccessful: Message is not sent please try again 
-3.	Exception: Internet connecting error.
+1.	**Successful:**  Message has been sent to our admin
+2.	**Unsuccessful:** Message is not sent please try again 
+3.	**Exception:** Internet connecting error.
 
 
 # **Title: User can Logout** 
@@ -174,9 +174,9 @@
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
 ### **Post Conditions:**
-1.	Successful:  Login successfully done 
-2.	Unsuccessful: Logout error please check internet connection
-3.	Exception: Internet connecting error.
+1.	**Successful:**  Login successfully done 
+2.	**Unsuccessful:** Logout error please check internet connection
+3.	**Exception:** Internet connecting error.
 
 
 
