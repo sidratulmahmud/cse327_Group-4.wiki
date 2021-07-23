@@ -14,7 +14,7 @@
 2.	User will have an Android phone.
 3.	User is familiar with different apps and knows their functions.
 4.	User has an Internet connection.
-### **Post Conditions: **
+### **Post Conditions:**
 1.	Successful: Account has been created successfully.
 2.	Unsuccessful: Internet error / User has not filled up all the information.
 3.	Exception: Stay in same page 
