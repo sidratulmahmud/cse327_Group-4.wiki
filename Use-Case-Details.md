@@ -1,10 +1,10 @@
 ##  **Title: Create an Account**
 ### **Actor: User**
 ### **Scenario:** 
-1.	User has to input E-mail, Password, Name, Gender, Phone Number, and Address.
-2.	Check Email Addresses if valid or not.
-3.      The password should be more than 6 characters.
-4.      Store a new data in firebase
+1.User has to input E-mail, Password, Name, Gender, Phone Number, and Address.
+2.Check Email Addresses if valid or not.
+3.The password should be more than 6 characters.
+4. Store a new data in firebase
 
 ### **Exception:**
 1.	Email Address is not valid.
