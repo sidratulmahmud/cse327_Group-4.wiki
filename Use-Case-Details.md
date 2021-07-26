@@ -7,7 +7,7 @@
 
 3.The password should be more than 6 characters.
 
-4. Store a new data in firebase
+4.Store a new data in firebase
 
 ### **Exception:**
 1.	Email Address is not valid.
