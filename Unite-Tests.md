@@ -30,7 +30,7 @@ counter_app/
 ```
 
 
-## 3.Create a class to test 
+## 3. Create a class to test 
 Here we have to create a counter class inside the lib/counter.dart file. It is responsible for incrementing and decrementing a value which starts from 0
 
 ### Example: 
