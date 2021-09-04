@@ -43,39 +43,39 @@ ListView is the most commonly used scrolling widget. It displays its children on
 There are four options for constructing a ListView 
 
 ###  Example: 
+```
+ListView(
 
-ListView(\ 
+padding: const EdgeInsets.all(8),
 
-padding: const EdgeInsets.all(8),\
-
-  children: <Widget>[\
-       Container(\
-              height: 30,\
-              color: Colors.blue,\
-              child:  Center(\
-              child: Text(‘Text1')),\
+  children: <Widget>[
+       Container(
+              height: 30,
+              color: Colors.blue,
+              child:  Center(
+              child: Text(‘Text1')),
     ),
-       Container(\
-              height: 50,\
-              color: Colors.red,\
-              child: const Center(\
-              child: Text(‘Text2')),\
-    ),\
-  ],\
+       Container(
+              height: 50,
+              color: Colors.red,
+              child: const Center(
+              child: Text(‘Text2')),
+    ),
+  ],
 )
-
+```
 ## Linked  Page 
 
 We can link one page to other pages in an application by using  onPressed( ) 
 
 ### Example: 
-
-   children: [\
-                 Container(\
-                           child: RaisedButton(onPressed: () {\
-                           setState() {  page.name }\
+```
+   children: [
+                 Container(
+                           child: RaisedButton(onPressed: () {
+                           setState() {  page.name }
                   }),
-
+```
 ## Image Import: 
 
 when we are taking any image for the app from firebase it is determined as NetworkImage and when the image is being taken from the file of the pc then it is determined as AssetImage
