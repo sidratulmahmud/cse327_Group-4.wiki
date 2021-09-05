@@ -12,7 +12,7 @@ Start Time: 10.00 pm End Time: 11.45pm
 |Coding for " Log In " function |	SH	|01/09/2021|
 |Coding for "Homepage with categorized products page" function|	SM	|01/09/2021|
 |Coding for "Search for a product" function|	SM	|01/09/2020|
-|Coding for "Menu bar with user email and profile pic" function|	A	|01/09/2021|
+|Coding for "Individual products details page" function|	A	|01/09/2021|
 |Coding for "Add to cart and checkout" function|	A	|01/09/2021|
 |Coding for "View and edit profile" function|	M	|01/09/2021|
 |Coding for "Contact us" function|	M	|01/09/2021|
